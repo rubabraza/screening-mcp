@@ -27,7 +27,8 @@ evals/run_eval.py               runs the cases against a model and scores its to
 Needs [uv](https://docs.astral.sh/uv/). uv downloads a matching Python itself if you don't have one, so you don't need to install Python separately.
 
 ```powershell
-cd "D:\Projects Data\AI Engineer\projects\screening-mcp"
+git clone https://github.com/rubabraza/screening-mcp
+cd screening-mcp
 uv sync --extra dev
 uv run pytest
 ```
@@ -51,7 +52,7 @@ Switch account by setting `SCREENING_TENANT=globex` in the Inspector's environme
 ## Use it from Claude Code
 
 ```powershell
-claude mcp add screening -e SCREENING_TENANT=acme -- "D:\Projects Data\AI Engineer\projects\screening-mcp\.venv\Scripts\screening-mcp.exe"
+claude mcp add screening -e SCREENING_TENANT=acme -- "C:\path\to\screening-mcp\.venv\Scripts\screening-mcp.exe"
 ```
 
 Then ask Claude Code things like "who are we still waiting on?" and watch which tools it calls.
